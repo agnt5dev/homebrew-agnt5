@@ -1,27 +1,27 @@
 class Agnt5 < Formula
   desc "CLI for AGNT5, a runtime for production-ready AI agents"
   homepage "https://agnt5.com"
-  version "20261231-5628cd"
+  version "20270101-ec963c"
 
   on_macos do
     on_arm do
-      url "https://cdn.agnt5.com/cli/20261231-5628cd/agnt5-darwin-arm64"
-      sha256 "3bdafa8f23c33a1a9927f15de8b4fd6180db68d5e5fe0c661a5e737ed2126a2e"
+      url "https://cdn.agnt5.com/cli/20270101-ec963c/agnt5-darwin-arm64"
+      sha256 "4cda53b7cd8c7940b662b9674f9ff7603d6f93f8b058d7ee8ee2c579542eeedb"
     end
     on_intel do
-      url "https://cdn.agnt5.com/cli/20261231-5628cd/agnt5-darwin-amd64"
-      sha256 "1fc43a931691ce73731e7fafdf90b0317601b012018fc3c6998a427baed35eb8"
+      url "https://cdn.agnt5.com/cli/20270101-ec963c/agnt5-darwin-amd64"
+      sha256 "8a3da5518b62b42b2473c9f08417c22f83dd394ba2f764897a888ebdfc2f7947"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.agnt5.com/cli/20261231-5628cd/agnt5-linux-arm64"
-      sha256 "058473b9ce627f0baacc8ede9aa8b92975c3465eb6bc0e6ddf3639f85606d53d"
+      url "https://cdn.agnt5.com/cli/20270101-ec963c/agnt5-linux-arm64"
+      sha256 "1df690e8db134cede8ee703b7f40bf42713f5e945012f6e6a2612a44612e2ec8"
     end
     on_intel do
-      url "https://cdn.agnt5.com/cli/20261231-5628cd/agnt5-linux-amd64"
-      sha256 "88bfa03b58853b57d4786b53c1db904a208ec82276b2115fd3e42665f4db84d3"
+      url "https://cdn.agnt5.com/cli/20270101-ec963c/agnt5-linux-amd64"
+      sha256 "bf632c7ff2cd7cea374ec5e4c8d7a4bb432b83beaa7907f5b4f7559d85311722"
     end
   end
 
